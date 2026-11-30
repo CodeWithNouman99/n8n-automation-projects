@@ -131,10 +131,23 @@ n8n-automation-projects/
 │   ├── README.md
 │   └── screenshots/
 │
-└── devBuddy/
-    ├── devbuddy-main.json            # AI assistant + Q&A
-    ├── devbuddy-daily.json           # Daily task scheduler
-    ├── devbuddy-weekly-report.json   # Manager report
+├── devBuddy/
+│   ├── devbuddy-main.json            # AI assistant + Q&A
+│   ├── devbuddy-daily.json           # Daily task scheduler
+│   ├── devbuddy-weekly-report.json   # Manager report
+│   └── README.md
+│
+└── ai-job-hunter/
+    ├── workflows/
+    │   ├── wf0-cv-brain.json             # CV → vector embeddings
+    │   ├── wf1-job-collector.json        # Daily job fetch from APIs
+    │   ├── wf2-job-matcher.json          # RAG match score 0–100
+    │   ├── wf3-cover-letter-writer.json  # Tailored cover letters
+    │   ├── wf4-whatsapp-assistant.json   # Chat control + alerts
+    │   └── wf5-error-guard.json          # Failure alerts
+    ├── database/
+    │   └── supabase_schema.sql
+    ├── .env.example
     └── README.md
 ```
 
