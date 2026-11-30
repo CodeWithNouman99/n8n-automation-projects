@@ -27,7 +27,7 @@ Every workflow is built to handle the full lifecycle of a process — triggers, 
 | 🎙️ **[TableTalk AI](./tabletalk-ai)** | Restaurants miss calls at peak hours and bookings live in a notebook. An ElevenLabs voice receptionist answers in Urdu and English, books, changes and cancels tables, and saves every booking live to Google Sheets through n8n. | ElevenLabs · n8n · Google Sheets · Webhooks |
 |  **[Client Onboarding Automation](./client-onboarding-automation)** | Onboarding a new client takes hours of repetitive setup. One form submission provisions a Drive workspace, Slack channel, welcome email, kickoff call and a client log for the admin dashboard. | n8n · Webhook · Google Sheets · Drive · Slack · Gmail · Calendar |
 |  **[DevBuddy](./devBuddy)** | New developers get stuck and seniors lose time answering repeat questions. An AI onboarding buddy sends a WhatsApp welcome, one task a day, answers from company docs, raises stuck alerts and sends a weekly manager report. | n8n · WhatsApp Cloud API · Gemini · Google Workspace |
-|  **[AI Job Hunter](./ai-job-hunter)** | Job hunting means hours of searching and rewriting cover letters. Finds jobs, matches them with my CV using RAG, writes tailored cover letters and tracks applications. 🚧 *Work in progress* | n8n · Gemini · Supabase · WhatsApp Cloud API |
+|  **[AI Job Hunter](./ai-job-hunter)** | Job hunting means hours of searching and rewriting cover letters. Finds jobs, matches them with my CV using RAG, writes tailored cover letters and tracks applications. | n8n · Gemini · Supabase · WhatsApp Cloud API |
 
 ---
 
@@ -56,6 +56,12 @@ Every workflow is built to handle the full lifecycle of a process — triggers, 
 - Answers developer questions grounded in **company documentation**
 - Detects blockers and sends **stuck alerts** to the team
 - Generates an automated **weekly progress report** for managers
+
+### AI Job Hunter
+- **Six modular workflows** (WF0–WF5): CV brain, job collector, matcher, cover-letter writer, WhatsApp assistant and error guard
+- CV stored as **vector embeddings** in Supabase (pgvector) for RAG matching
+- Every new job gets a **0–100 match score** against the most relevant parts of the CV
+- Tailored **cover letters** for strong matches, managed from WhatsApp
 
 ---
 ##  Workflow Previews
