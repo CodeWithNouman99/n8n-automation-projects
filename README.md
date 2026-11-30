@@ -82,6 +82,14 @@ Every workflow is built to handle the full lifecycle of a process — triggers, 
 
 </details>
 
+<details open>
+<summary><b>TableTalk AI</b></summary>
+<br>
+
+![TableTalk AI n8n workflow](./tabletalk-ai/workflows/tabletalk-workflow.png)
+
+</details>
+
 ---
 
 ##  Quick Start
